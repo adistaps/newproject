@@ -1,7 +1,7 @@
 'use client';
 
 import Link from 'next/link';
-import { Facebook, Share2, Linkedin, Camera, MapPin, Phone, Mail } from 'lucide-react';
+import { Heart, Share2, Link2, Camera, MapPin, Phone, Mail } from 'lucide-react';
 
 export function Footer() {
   return (
@@ -21,9 +21,9 @@ export function Footer() {
             </p>
             <div className="flex gap-3">
               {[
-                { icon: Facebook, href: '#' },
+                { icon: Heart, href: '#' },
                 { icon: Share2, href: '#' },
-                { icon: Linkedin, href: '#' },
+                { icon: Link2, href: '#' },
                 { icon: Camera, href: '#' },
               ].map((social, idx) => {
                 const Icon = social.icon;
